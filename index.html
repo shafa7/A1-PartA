@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Website</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      header {
+        background-color: #fff8e7;
+        width: 100%;
+      }
+
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px;
+      }
+
+      .logo h2 {
+        color: #438bc4;
+        font-size: 24px;
+        font-weight: 700;
+      }
+
+      .links ul {
+        list-style: none;
+        display: flex;
+        gap: 20px;
+      }
+
+      .links ul li a {
+        text-decoration: none;
+        color: #438bc4;
+        font-size: 18px;
+        font-weight: bold;
+      }
+
+      .links ul li a:hover {
+        color: #0055a0;
+      }
+
+      .intro {
+        height: 80vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-image: url("https://i.pinimg.com/1200x/b3/93/81/b3938122aaad4a58428d6fb1b6b6647d.jpg");
+        background-size: cover;
+        background-position: center;
+        color: white;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        font-family: "Times New Roman", Times, serif;
+      }
+
+
+      .places h3{
+        text-align: center;
+        color: #438bc4;
+        padding-top: 30px;
+      }
+
+      .places ol {
+        padding: 25px;
+      }
+
+      .places ol li {
+        margin: 10px 0;
+      }
+
+      .places ol li a {
+        text-decoration: none;
+        color: black;
+        font-size: 18px;
+      }
+
+      .places ol li a:hover {
+        color: #0055a0;
+      }
+
+      footer {
+        background-color: #438bc4;
+        text-align: center;
+        padding: 10px;
+        width: 100%;
+      }
+
+      footer p {
+        color: #fff;
+        font-size: 16px;
+      }
+
+      .contact {
+        background: url("https://i.pinimg.com/736x/01/2c/bf/012cbf6ea3c8285f544741d9aeb4340a.jpg");
+        padding: 20px;
+        height: 30vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+      }
+
+      .contact h3 {
+        color: white;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        margin-bottom: 15px;
+      }
+
+      .contact .btn {
+        padding: 10px;
+        font-size: 16px;
+        background-color: #438bc4;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+
+      .contact .btn:hover {
+        background-color: #0055a0;
+      }
+
+      .contact .btn a {
+        text-decoration: none;
+        color: white;
+      }
+
+      ul li img {
+        height: 50vh;
+      }
+
+      .desc {
+        padding: 25px;
+      }
+
+      .about h3 {
+        text-align: center;
+        padding: 10px;
+        color: #438bc4;
+      }
+
+      .list {
+        padding-bottom: 20px;
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+      }
+
+      .box{
+        border: 1px solid black;
+        padding: 10px;
+        margin: 20px;
+      }
+
+      .about .btn{
+        font-size: large;
+        padding: 10px;
+        font-size: 12px;
+        background-color: #438bc4;
+        color: white;
+        border: none;
+        border-radius: 2px;
+        cursor: pointer;
+        margin-top: 15px;
+      }
+
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <div class="logo">
+          <h2>Travel</h2>
+        </div>
+
+        <div class="links" id="menu">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="">About</a></li>
+            <li><a href="">Contact</a></li>
+            <li><a href="">Signup/Signin</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="intro">
+        <h2>Welcome to Travel Website</h2>
+        <p>Choose the best with us!</p>
+      </section>
+
+      <section class="places">
+        <h3>Top 5 Travel Destinations of 2025</h3>
+        <ol>
+          <li><a href="#l">London</a></li>
+          <ul type="none">
+            <li>
+              <img
+                src="https://i.pinimg.com/736x/14/a3/d0/14a3d017f7165e86db1c2bb660f63ff2.jpg"
+                alt=""
+              />
+            </li>
+          </ul>
+
+          <li><a href="#j">Japan</a></li>
+          <ul type="none">
+            <li>
+              <img
+                src="https://i.pinimg.com/1200x/fd/7b/ec/fd7becf818dc6a4be682b5dc77a5b1e3.jpg"
+                alt=""
+              />
+            </li>
+          </ul>
+
+          <li><a href="#b">Bali</a></li>
+          <ul type="none">
+            <li>
+              <img
+                src="https://i.pinimg.com/1200x/02/21/ad/0221ad079845c3157be2a3e2bef978ce.jpg"
+                alt=""
+              />
+            </li>
+          </ul>
+
+          <li><a href="#d">Dubai</a></li>
+          <ul type="none">
+            <li>
+              <img
+                src="https://i.pinimg.com/1200x/f3/13/72/f313720369723fd2b7487faa05c5923d.jpg"
+                alt=""
+              />
+            </li>
+          </ul>
+
+          <li><a href="#i">Italy</a></li>
+          <ul type="none">
+            <li>
+              <img
+                src="https://i.pinimg.com/1200x/01/a0/59/01a059410aa9a9723eb12f1d8b8eecd6.jpg"
+                alt=""
+              />
+            </li>
+          </ul>
+        </ol>
+      </section>
+
+      <section class="about">
+        <h3>Description</h3>
+        <ul class="desc" type="none">
+          <div class="box">
+            <li id="l" class="list">London</li>
+            <p>
+              London is the capital city of the United Kingdom and one of the
+              most famous cities in the world. It is known for landmarks like
+              Big Ben, Buckingham Palace, and the London Eye. The River Thames
+              flows through the heart of the city. London is a global center for
+              culture, history, education, and business. It is a diverse city
+              with people from many countries and cultures.
+            </p>
+            <button class="btn">Book Now</button>
+          </div>
+
+          <div class="box">
+            <li id="j" class="list">Japan</li>
+            <p>
+              Japan is an island country in East Asia known for its rich culture
+              and advanced technology. Its capital city is Tokyo, one of the
+              largest and busiest cities in the world. Japan is famous for Mount
+              Fuji, cherry blossoms, and traditional arts like tea ceremony and
+              origami. It blends ancient traditions with modern life and
+              innovation. Japanese cuisine such as sushi and ramen is popular
+              worldwide.
+            </p>
+            <button class="btn">Book Now</button>
+          </div>
+
+          <div class="box">
+            <li id="b" class="list">Bali</li>
+            <p>
+              Bali is a beautiful island in Indonesia known for its beaches and
+              natural scenery. It is famous for its temples, rice terraces, and
+              traditional dances. Bali attracts tourists from all over the
+              world. The island has a rich culture and spiritual atmosphere. It
+              is a popular destination for relaxation and adventure.
+            </p>
+            <button class="btn">Book Now</button>
+          </div>
+
+          <div class="box">
+            <li id="d" class="list">Dubai</li>
+            <p>
+              Dubai is a city in the United Arab Emirates known for its modern
+              architecture and luxury lifestyle. It is famous for the Burj
+              Khalifa, the tallest building in the world. Dubai is a major hub
+              for tourism, shopping, and business. The city features artificial
+              islands, desert safaris, and luxury hotels. It blends traditional
+              Arabian culture with futuristic innovation.
+            </p>
+            <button class="btn">Book Now</button>
+          </div>
+
+          <div class="box">
+            <li id="i" class="list">Italy</li>
+            <p>
+              Italy is a country in Southern Europe known for its rich history
+              and art. Its capital is Rome, home to the Colosseum and Vatican
+              City. Italy is famous for its cuisine, including pizza, pasta, and
+              gelato. The country has beautiful landscapes, from the Alps to the
+              Amalfi Coast. It is renowned for fashion, architecture, and
+              cultural heritage.
+            </p>
+            <button class="btn">Book Now</button>
+          </div>
+        </ul>
+      </section>
+
+      <section class="contact">
+        <h3>Book your dream destination</h3>
+        <button class="btn"><a href="">Contact</a></button>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Travel Website. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
